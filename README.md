@@ -3,7 +3,7 @@
 Tutorial "Local Library" website written in Node/Express.
 
 > [!NOTE]
-> **Don't open pull requests against this repository, even to practice editing on GitHub. See our [contributing](CONTRIBUTING.md) page for guidance on reporting problems and sharing ideas**
+> **Don't open pull requests against this repository unless you've agreed the changes with the MDN content team first. See [Contributing](#contributing) for further guidance.**
 
 ---
 
@@ -76,3 +76,18 @@ To set the project up for development, with a database that keeps your data:
    Use `npm start` instead to run the server without watching for changes.
 
 6. Open a browser to <http://localhost:3000/> to open the library site.
+
+## Contributing
+
+The project is the result of carefully running through all the steps in the [tutorial on MDN](https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Server-side/Express_Nodejs/Tutorial_local_library_website).
+Any changes to this project or the related content on MDN must be synchronized.
+Generally it is better to implement changes here before submitting them to the MDN [content](https://github.com/mdn/content) repo.
+
+Before submitting a PR:
+
+1. Open an issue to discuss your proposed change, here, or on the MDN content repo, and get it agreed with the MDN content team.
+2. make sure that the tests pass:
+
+   ```bash
+   npm test
+   ```
