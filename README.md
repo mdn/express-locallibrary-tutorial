@@ -86,7 +86,7 @@ Generally it is better to implement changes here before submitting them to the M
 Before submitting a PR:
 
 1. Open an issue to discuss your proposed change, here, or on the MDN content repo, and get it agreed with the MDN content team.
-2. make sure that the tests pass:
+2. Make sure that the tests pass:
 
    ```bash
    npm test
