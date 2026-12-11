@@ -2,6 +2,9 @@
 
 Tutorial "Local Library" website written in Node/Express.
 
+> [!NOTE]
+> **Don't open pull requests against this repository unless you've agreed the changes with the MDN content team first. See [Contributing](#contributing) for further guidance.**
+
 ---
 
 This web application creates an online catalog for a small local library, where users can browse available books and manage their accounts.
@@ -43,6 +46,7 @@ To set the project up for development, with a database that keeps your data:
      ```
 
    - Use a hosted database such as [MongoDB Atlas](https://www.mongodb.com/products/platform/atlas-database), and set the `MONGODB_URI` environment variable to its connection string.
+
 3. Once you have node setup install the project in the root of your clone of this repo:
 
    ```bash
@@ -76,11 +80,14 @@ To set the project up for development, with a database that keeps your data:
 ## Contributing
 
 The project is the result of carefully running through all the steps in the [tutorial on MDN](https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Server-side/Express_Nodejs/Tutorial_local_library_website).
-Any changes to either MDN or this project must be synchronized.
-Generally it is better to implement changes here before submitting them to MDN.
+Any changes to this project or the related content on MDN must be synchronized.
+Generally it is better to implement changes here before submitting them to the MDN [content](https://github.com/mdn/content) repo.
 
-Before submitting a PR, make sure that the tests pass:
+Before submitting a PR:
 
-```bash
-npm test
-```
+1. Open an issue to discuss your proposed change, here, or on the MDN content repo, and get it agreed with the MDN content team.
+2. Make sure that the tests pass:
+
+   ```bash
+   npm test
+   ```
